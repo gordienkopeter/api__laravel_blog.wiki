@@ -1,4 +1,5 @@
-[Version 1](#version-1)
+* [Categories](#categories)
+* [Posts](#posts)
 
 
 
